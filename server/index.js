@@ -15,7 +15,7 @@ PostITApp.use(cors())
 PostITApp.listen(process.env.PORT, async () => {
     try {
         //console.log("Server running at port " + process.env.PORT)
-        console.log(`Server running at port ${process.env.PORT}`)
+        console.log(`Server running at port:  ${process.env.PORT}`)
         await mongoose.connect(`mongodb+srv://${process.env.UID}:${process.env.PWD}@cluster0.uqhgnwr.mongodb.net/${process.env.DB}`)
         console.log("Database connected !")
     } catch (err) {
